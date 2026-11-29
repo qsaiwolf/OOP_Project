@@ -19,6 +19,10 @@ A Java Object-Oriented Programming (OOP) NetBeans project that models a computer
 - [`src/OOP_Project/RAM.java`](src/OOP_Project/RAM.java) — Models RAM total capacity, used memory, and free memory display.
 - [`src/OOP_Project/Storage.java`](src/OOP_Project/Storage.java) — Models storage model, total capacity, and available storage calculation.
 
+## UML Class Diagram
+
+![UML Class Diagram](uml-class-diagram.png)
+
 ## How to Run
 
 ### NetBeans
